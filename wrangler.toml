@@ -1,7 +1,7 @@
 # Cloudflare Worker that serves the research hub as static files (lsgamma.quantt.ca).
 # Deploy command: npx wrangler deploy (previews: npx wrangler versions upload).
 # Wrangler runs [build] first, so no build command is needed in the Cloudflare dashboard.
-name = "lsgamma-quantt-ca"
+name = "quantt-lsgamma"
 compatibility_date = "2026-10-01"
 
 [build]
