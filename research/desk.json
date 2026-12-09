@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T11:03:49-05:00",
+ "asof": "2026-12-09T11:03:37-05:00",
  "rules": {
   "forecaster": "garch",
   "short_band": 0.02,
@@ -410,27 +410,18 @@
    "iv": 0.1896,
    "vrp": -0.0239,
    "signal": "flat"
+  },
+  {
+   "date": "2026-12-09",
+   "expiry": "2027-01-08",
+   "dte": 30,
+   "rv_forecast": 0.2028,
+   "iv": 0.1732,
+   "vrp": -0.0296,
+   "signal": "flat"
   }
  ],
- "position": {
-  "side": "long",
-  "right": "C",
-  "strike": 714.0,
-  "expiry": "2026-12-18",
-  "qty": 11,
-  "entry_price": 18.88,
-  "entry_date": "2026-11-24",
-  "hedge_shares": -667,
-  "dte": 10,
-  "mark_ts": "2026-12-08T11:01:52-05:00",
-  "spot": 719.8903,
-  "premium": 20768.0,
-  "stop": -10384.0,
-  "take": null,
-  "option_pnl": -4741.0,
-  "hedge_pnl": 2934.5774,
-  "pnl": -1806.4226
- },
+ "position": null,
  "trades": [
   {
    "date": "2026-11-05",
@@ -515,9 +506,21 @@
    "price": 18.88,
    "reason": null,
    "pnl": null
+  },
+  {
+   "date": "2026-12-09",
+   "action": "close",
+   "side": "long",
+   "right": "C",
+   "strike": 714.0,
+   "expiry": "2026-12-18",
+   "qty": 11,
+   "price": 16.88,
+   "reason": "flat",
+   "pnl": -2884.4187
   }
  ],
- "realized": -3754.3516,
+ "realized": -6638.7703,
  "book": [
   {
    "date": "2026-10-02",
@@ -758,6 +761,12 @@
    "realized": -3754.3516,
    "open": -1806.4226,
    "total": -5560.7742
+  },
+  {
+   "date": "2026-12-09",
+   "realized": -6638.7703,
+   "open": 0.0,
+   "total": -6638.7703
   }
  ]
 }
